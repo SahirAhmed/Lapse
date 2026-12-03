@@ -1,0 +1,149 @@
+<resources>
+    <string name="app_name">Lapse</string>
+
+    <!-- Navigation & General -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_theme_switch">Switch appearance theme</string>
+    <string name="cd_new_collection">Create new collection</string>
+    <string name="cd_capture_photo">Capture photo</string>
+    <string name="cd_import_photos">Import existing photos</string>
+    <string name="cd_play_timelapse">Play time-lapse</string>
+    <string name="cd_collection_cover">Collection cover photo</string>
+    <string name="cd_frame_thumbnail">Time-lapse frame</string>
+    <string name="cd_ghost_overlay">Previous photo ghost alignment overlay</string>
+    <string name="cd_toggle_ghost">Toggle ghost overlay</string>
+    <string name="cd_toggle_grid">Toggle alignment grid</string>
+    <string name="cd_flip_camera">Switch front or rear camera</string>
+    <string name="cd_toggle_flash">Toggle camera flash</string>
+    <string name="cd_shutter">Take photo</string>
+    <string name="cd_play_pause">Play or pause time-lapse</string>
+    <string name="cd_toggle_loop">Toggle playback looping</string>
+    <string name="cd_share_video">Share exported MP4 video</string>
+    <string name="cd_move_up">Move frame earlier</string>
+    <string name="cd_move_down">Move frame later</string>
+    <string name="cd_delete_frame">Delete frame</string>
+    <string name="cd_edit_collection">Edit collection settings</string>
+    <string name="cd_open_support">Open Support</string>
+    <string name="cd_toggle_timer">Toggle camera countdown timer</string>
+    <string name="cd_select_lens">Select camera lens %1$s</string>
+
+    <!-- Home / Collections Hub -->
+    <string name="home_subtitle">VISUAL CHRONICLES</string>
+    <string name="home_new_collection">New Collection</string>
+    <string name="home_empty_title">Document change, one frame at a time</string>
+    <string name="home_empty_body">Create a collection to organize daily or periodic photos into dedicated Pictures/Lapse folders and compile them into smooth MP4 time-lapses.</string>
+    <string name="home_empty_cta">Create First Collection</string>
+    <string name="home_theme_system">System</string>
+    <string name="home_theme_light">Light</string>
+    <string name="home_theme_dark">Dark</string>
+
+    <!-- Collection Editor -->
+    <string name="editor_create_title">New Collection</string>
+    <string name="editor_edit_title">Collection Settings</string>
+    <string name="editor_name_label">Collection Name</string>
+    <string name="editor_name_placeholder">e.g. Monstera Growth, Daily Sky</string>
+    <string name="editor_desc_label">Note (Optional)</string>
+    <string name="editor_desc_placeholder">Angle, lighting note, or goal</string>
+    <string name="editor_folder_preview">LOCAL FOLDER</string>
+    <string name="editor_reminder_section">CAPTURE REMINDER</string>
+    <string name="editor_reminder_toggle">Notify me to add a photo</string>
+    <string name="editor_frequency_label">Frequency</string>
+    <string name="editor_custom_days_label">Every N days</string>
+    <string name="editor_time_label">Reminder Time</string>
+    <string name="editor_save">Save Collection</string>
+    <string name="editor_create">Create Collection</string>
+    <string name="editor_cancel">Cancel</string>
+    <string name="editor_delete">Delete Collection</string>
+    <string name="editor_name_required">Please enter a collection name.</string>
+
+    <!-- Collection Detail -->
+    <string name="detail_capture">Capture</string>
+    <string name="detail_import">Import</string>
+    <string name="detail_reorder">Reorder</string>
+    <string name="detail_done_reorder">Done</string>
+    <string name="detail_auto_align">Smart Align</string>
+    <string name="detail_play_lapse">Play Lapse</string>
+    <string name="detail_empty_title">No frames yet</string>
+    <string name="detail_empty_body">Snap your first photo with the camera or import older photos in sequence to start building this time-lapse.</string>
+    <string name="detail_need_two_frames">Add at least 2 photos to play a time-lapse</string>
+    <string name="detail_reminder_off">Reminders off</string>
+    <string name="detail_folder_copied">Folder path copied</string>
+    <string name="detail_saved_photo">Saved to %1$s</string>
+    <string name="detail_imported_count">Imported %1$d photos to %2$s</string>
+
+    <!-- Import Staging -->
+    <string name="import_title">Set Photo Order</string>
+    <string name="import_subtitle">Arrange photos before copying them into your collection folder.</string>
+    <string name="import_placement_append">Append to end</string>
+    <string name="import_placement_prepend">Prepend (older photos)</string>
+    <string name="import_auto_align_toggle">AI center &amp; align uploaded photos</string>
+    <string name="import_reverse">Reverse Order</string>
+    <string name="import_confirm">Import %1$d Photos</string>
+
+    <!-- AI Subject Asker -->
+    <string name="ai_asker_title">AI Smart Center</string>
+    <string name="ai_asker_analyzing">Looking at your collection to identify what you want centered across frames...</string>
+    <string name="ai_asker_detected_label">DETECTED IN YOUR PHOTOS</string>
+    <string name="ai_asker_input_label">Subject to center</string>
+    <string name="ai_asker_input_placeholder">e.g. Monstera plant, my face, coffee mug</string>
+    <string name="ai_asker_autozoom_hint">Lapse will center this subject and auto-zoom frames so its size stays consistent.</string>
+    <string name="ai_asker_confirm">Center &amp; Align</string>
+    <string name="ai_asker_offline_fallback">Use Offline Pixel Align</string>
+
+    <!-- Camera Capture -->
+    <string name="camera_permission_title">Camera access needed</string>
+    <string name="camera_permission_body">Grant camera permission to capture aligned photos directly into your collection folder.</string>
+    <string name="camera_permission_grant">Allow Camera</string>
+    <string name="camera_ghost_label">GHOST</string>
+    <string name="camera_retake">Retake</string>
+    <string name="camera_use_photo">Save Frame</string>
+    <string name="camera_mirror">Mirror</string>
+    <string name="camera_timer_cancel_hint">TAP TO CANCEL</string>
+    <string name="cd_toggle_mirror">Toggle mirror photo</string>
+
+    <!-- Time-Lapse Player & Export -->
+    <string name="player_title">Time-Lapse</string>
+    <string name="player_export_mp4">Export MP4</string>
+    <string name="player_fps_label">SPEED</string>
+    <string name="player_stamp_toggle">Date Stamp</string>
+    <string name="player_align_toggle">Smart Align Frames</string>
+    <string name="export_dialog_title">Export MP4 Video</string>
+    <string name="export_resolution_label">Resolution</string>
+    <string name="export_burn_date">Include date &amp; frame watermark</string>
+    <string name="export_apply_alignment">Apply AI centering &amp; auto-zoom</string>
+    <string name="export_start">Start Export</string>
+    <string name="export_success_title">MP4 Exported</string>
+    <string name="export_share">Share MP4</string>
+    <string name="export_done">Done</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Collection Reminders</string>
+    <string name="notif_channel_desc">Scheduled reminders to capture or upload a new photo for your Lapse collections.</string>
+    <string name="notif_title">Time for %1$s</string>
+    <string name="notif_body">Capture or upload today\'s frame to keep your time-lapse consistent.</string>
+    <string name="notif_action_capture">Capture Now</string>
+
+    <!-- Support -->
+    <string name="support_title">Support</string>
+    <string name="support_subtitle">LAPSE HELP DESK</string>
+    <string name="support_intro_title">Send us a message</string>
+    <string name="support_intro_body">Report a bug, suggest a feature, or ask a question about Lapse. Your message is sent directly to the developer.</string>
+    <string name="support_topic_label">TOPIC</string>
+    <string name="support_subject_label">Subject (Optional)</string>
+    <string name="support_subject_placeholder">Short summary of your message</string>
+    <string name="support_message_label">Message</string>
+    <string name="support_message_placeholder">Describe what happened or how we can help...</string>
+    <string name="support_contact_section">YOUR CONTACT INFO (OPTIONAL)</string>
+    <string name="support_name_label">Your Name (Optional)</string>
+    <string name="support_name_placeholder">How should we address you?</string>
+    <string name="support_contact_label">Email or Contact (Optional)</string>
+    <string name="support_contact_placeholder">Email or handle if you would like a reply</string>
+    <string name="support_privacy_note">Contact info is optional. The app name and basic device info are included automatically so we can assist you faster.</string>
+    <string name="support_send">Send Message</string>
+    <string name="support_sending">Sending...</string>
+    <string name="support_sent_title">Message sent</string>
+    <string name="support_sent_body">Thanks for reaching out about Lapse. If you included contact info, we will get back to you as soon as possible.</string>
+    <string name="support_back_home">Back to Lapse</string>
+    <string name="support_send_another">Send Another Message</string>
+</resources>

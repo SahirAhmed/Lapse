@@ -1,0 +1,6 @@
+{
+  "name": "Lapse",
+  "description": "Minimalist monochrome time-lapse tracker with per-collection local folders, ghost-overlay camera alignment, scheduled reminders, and MP4 video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
